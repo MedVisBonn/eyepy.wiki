@@ -25,6 +25,7 @@ Welcome to the eyepy wiki!
 ### Visualization
 
 - [ ] Scalebar annotation option on EyeEnface and EyeBscsan plots
+- [ ] Annotate EyeEnface/EyeBscan with meta data (arbitrary key value pairs overlayed in one of the image corners)
 - [ ] Composite plot function to create plots similar to the header image in the README
 - [ ] Enable A-Scan annotations on B-scans (for visualizing information mapped from the localizer space) 
 
