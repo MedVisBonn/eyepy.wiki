@@ -32,3 +32,5 @@ Welcome to the eyepy wiki!
 ## CI
 
 - [ ] Fix deployment of documentation with new releases. Currently, documentation is deployed manually
+- [ ] Create test dummy data for all supported formats
+- [ ] Increase the overall test coverage 
